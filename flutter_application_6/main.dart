@@ -1,6 +1,7 @@
 import 'encapsulation.dart';
 import 'inheritance.dart';
 import 'abstraction.dart';
+import 'polymorphism.dart';
 
 void main() {
   Members member = Members();
@@ -15,4 +16,10 @@ void main() {
   bird myBird = bird("Tweety", 1, "Yellow");
   myBird.eat();
   
+  List<Animal> animals = [Dog(), Cat()];
+
+  for (var animal in animals) {
+    animal.makeSound(); 
+  
+}
   }
